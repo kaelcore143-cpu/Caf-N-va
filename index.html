@@ -1,0 +1,686 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Café Nōva - Cafetería artesanal con café de especialidad, postres artesanales y un ambiente acogedor.">
+    <title>Café Nōva | Cafetería Artesanal</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    
+    <!-- Styles -->
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container">
+            <a href="#" class="logo">Café Nōva</a>
+            
+            <button class="mobile-menu-toggle" aria-label="Menú">
+                <span class="hamburger"></span>
+            </button>
+            
+            <ul class="nav-menu">
+                <li><a href="#inicio" class="nav-link active">Inicio</a></li>
+                <li><a href="#menu" class="nav-link">Menú</a></li>
+                <li><a href="#servicios" class="nav-link">Servicios</a></li>
+                <li><a href="#nosotros" class="nav-link">Nosotros</a></li>
+                <li><a href="#galeria" class="nav-link">Galería</a></li>
+                <li><a href="#contacto" class="nav-link">Contacto</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero" id="inicio">
+        <div class="hero-background">
+            <img src="images/Cafetería noir con acentos rojos.png" alt="Interior del café con luz natural">
+        </div>
+        
+        <div class="container">
+            <div class="hero-content">
+                <span class="hero-subtitle">CAFETERÍA ARTESANAL</span>
+                <h1 class="hero-title">Café Nōva</h1>
+                <p class="hero-description">Café de especialidad, postres artesanales y un espacio para ti.</p>
+                
+                <div class="hero-cta">
+                    <a href="#menu" class="btn btn-primary">
+                        Ver menú
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                    <a href="#reservar" class="btn btn-secondary">Reservar</a>
+                </div>
+            </div>
+        </div>
+        
+        <div class="hero-corners">
+            <span class="corner corner-tl"></span>
+            <span class="corner corner-tr"></span>
+            <span class="corner corner-bl"></span>
+            <span class="corner corner-br"></span>
+        </div>
+    </section>
+
+    <!-- Features Bar -->
+    <section class="features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M17 8h1a4 4 0 110 8h-1M3 8h14v9a4 4 0 01-4 4H7a4 4 0 01-4-4V8zM6 2v2M10 2v2M14 2v2"/>
+                        </svg>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Café de especialidad</h3>
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M3 9l1-1h16l1 1v10a2 2 0 01-2 2H5a2 2 0 01-2-2V9zM12 5v4M9 3h6"/>
+                        </svg>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Postres artesanales</h3>
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M5 12.55a11 11 0 0114.08 0M1.42 9a16 16 0 0121.16 0M8.53 16.11a6 6 0 016.95 0M12 20h.01"/>
+                        </svg>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Wi-Fi gratuito</h3>
+                    </div>
+                </div>
+                
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                            <path d="M12 3c.132 0 .263 0 .393 0a7.5 7.5 0 007.92 12.446A9 9 0 1112 3z"/>
+                        </svg>
+                    </div>
+                    <div class="feature-text">
+                        <h3>Ambiente tranquilo</h3>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu" id="menu">
+        <div class="container">
+            <div class="menu-header">
+                <div class="menu-header-text">
+                    <span class="section-subtitle">NUESTRA CARTA</span>
+                    <h2 class="section-title">Menú<br><span class="highlight">Nōva.</span></h2>
+                    <p class="section-description">
+                        Cada producto es seleccionado y preparado con dedicación. Ingredientes de calidad, recetas artesanales y un toque que nos hace únicos.
+                    </p>
+                </div>
+                <div class="menu-tabs">
+                    <button class="menu-tab active" data-category="cafes">Cafés</button>
+                    <button class="menu-tab" data-category="postres">Postres</button>
+                    <button class="menu-tab" data-category="bebidas">Bebidas</button>
+                    <button class="menu-tab" data-category="brunch">Brunch</button>
+                </div>
+            </div>
+
+            <!-- Cafés -->
+            <div class="menu-category active" id="category-cafes">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Espresso</h4>
+                            <p class="menu-item-desc">Café de origen único, cuerpo intenso y crema dorada.</p>
+                        </div>
+                        <span class="menu-item-price">€2.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Cortado</h4>
+                            <p class="menu-item-desc">Espresso con un toque de leche vaporizada.</p>
+                        </div>
+                        <span class="menu-item-price">€2.80</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Cappuccino</h4>
+                            <p class="menu-item-desc">Espresso, leche vaporizada y espuma sedosa.</p>
+                        </div>
+                        <span class="menu-item-price">€3.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Latte</h4>
+                            <p class="menu-item-desc">Espresso con leche cremosa y arte latte.</p>
+                        </div>
+                        <span class="menu-item-price">€3.80</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Flat White</h4>
+                            <p class="menu-item-desc">Doble espresso con microespuma de leche.</p>
+                        </div>
+                        <span class="menu-item-price">€4.00</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">V60 Filtrado</h4>
+                            <p class="menu-item-desc">Método manual, notas florales y frutales.</p>
+                        </div>
+                        <span class="menu-item-price">€4.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Cold Brew</h4>
+                            <p class="menu-item-desc">Infusión en frío durante 18 horas. Suave y refrescante.</p>
+                        </div>
+                        <span class="menu-item-price">€4.20</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Mocha Nōva</h4>
+                            <p class="menu-item-desc">Espresso, chocolate belga y leche vaporizada.</p>
+                        </div>
+                        <span class="menu-item-price">€4.80</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Postres -->
+            <div class="menu-category" id="category-postres">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Tarta de queso</h4>
+                            <p class="menu-item-desc">Cremosa, con base de galleta artesanal.</p>
+                        </div>
+                        <span class="menu-item-price">€5.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Brownie de chocolate</h4>
+                            <p class="menu-item-desc">Densidad perfecta con nueces tostadas.</p>
+                        </div>
+                        <span class="menu-item-price">€4.80</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Croissant de mantequilla</h4>
+                            <p class="menu-item-desc">Hojaldrado, hecho en casa cada mañana.</p>
+                        </div>
+                        <span class="menu-item-price">€3.20</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Galletas artesanales</h4>
+                            <p class="menu-item-desc">Pack de 3: chispas de chocolate, avena o red velvet.</p>
+                        </div>
+                        <span class="menu-item-price">€3.80</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Cheesecake de frutos rojos</h4>
+                            <p class="menu-item-desc">Base crujiente y coulis de frutos del bosque.</p>
+                        </div>
+                        <span class="menu-item-price">€5.80</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Tiramisú Nōva</h4>
+                            <p class="menu-item-desc">Nuestra versión con café de especialidad.</p>
+                        </div>
+                        <span class="menu-item-price">€5.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Banana bread</h4>
+                            <p class="menu-item-desc">Esponjoso, con nueces y un toque de canela.</p>
+                        </div>
+                        <span class="menu-item-price">€3.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Tarta de zanahoria</h4>
+                            <p class="menu-item-desc">Con frosting de queso crema y especias.</p>
+                        </div>
+                        <span class="menu-item-price">€4.80</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Bebidas -->
+            <div class="menu-category" id="category-bebidas">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Matcha Latte</h4>
+                            <p class="menu-item-desc">Té matcha ceremonial con leche espumada.</p>
+                        </div>
+                        <span class="menu-item-price">€4.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Chai Latte</h4>
+                            <p class="menu-item-desc">Té negro con especias y leche vaporizada.</p>
+                        </div>
+                        <span class="menu-item-price">€4.20</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Chocolate caliente</h4>
+                            <p class="menu-item-desc">Chocolate belga fundido con leche cremosa.</p>
+                        </div>
+                        <span class="menu-item-price">€4.00</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Limón &amp; Hierbabuena</h4>
+                            <p class="menu-item-desc">Refrescante, con hierbabuena fresca y miel.</p>
+                        </div>
+                        <span class="menu-item-price">€3.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Smoothie de frutos rojos</h4>
+                            <p class="menu-item-desc">Frutos del bosque, yogur y miel.</p>
+                        </div>
+                        <span class="menu-item-price">€5.00</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Té de la casa</h4>
+                            <p class="menu-item-desc">Selección rotativa de tés premium. Pregunta por la variedad del día.</p>
+                        </div>
+                        <span class="menu-item-price">€3.20</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Agua con gas / sin gas</h4>
+                            <p class="menu-item-desc">Botella 50cl.</p>
+                        </div>
+                        <span class="menu-item-price">€2.00</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Zumo natural</h4>
+                            <p class="menu-item-desc">Naranja recién exprimida.</p>
+                        </div>
+                        <span class="menu-item-price">€3.80</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Brunch -->
+            <div class="menu-category" id="category-brunch">
+                <div class="menu-grid">
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Tostada de aguacate</h4>
+                            <p class="menu-item-desc">Pan de masa madre, aguacate, huevo poché y semillas.</p>
+                        </div>
+                        <span class="menu-item-price">€8.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Bowl de açaí</h4>
+                            <p class="menu-item-desc">Açaí, granola casera, plátano, coco y miel.</p>
+                        </div>
+                        <span class="menu-item-price">€9.00</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Sándwich caprese</h4>
+                            <p class="menu-item-desc">Mozzarella, tomate, albahaca y pesto en ciabatta.</p>
+                        </div>
+                        <span class="menu-item-price">€7.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Wrap de pollo</h4>
+                            <p class="menu-item-desc">Pollo marinado, rúcula, tomate seco y hummus.</p>
+                        </div>
+                        <span class="menu-item-price">€8.00</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Tostada francesa</h4>
+                            <p class="menu-item-desc">Brioche, frutas de temporada y sirope de arce.</p>
+                        </div>
+                        <span class="menu-item-price">€7.80</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Ensalada Nōva</h4>
+                            <p class="menu-item-desc">Mix de hojas, queso de cabra, nueces y vinagreta.</p>
+                        </div>
+                        <span class="menu-item-price">€7.20</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Huevos Benedict</h4>
+                            <p class="menu-item-desc">Muffin inglés, jamón, huevo poché y salsa holandesa.</p>
+                        </div>
+                        <span class="menu-item-price">€9.50</span>
+                    </div>
+                    <div class="menu-item">
+                        <div class="menu-item-info">
+                            <h4 class="menu-item-name">Bagel de salmón</h4>
+                            <p class="menu-item-desc">Salmón ahumado, queso crema, alcaparras y eneldo.</p>
+                        </div>
+                        <span class="menu-item-price">€9.00</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="servicios">
+        <div class="container">
+            <div class="services-layout">
+                <div class="services-image">
+                    <img src="images/services-pour.png" alt="Preparación de café de especialidad">
+                </div>
+                
+                <div class="services-content">
+                    <span class="section-subtitle">NUESTROS SERVICIOS</span>
+                    <h2 class="section-title">Más que café,<br><span class="highlight">una experiencia.</span></h2>
+                    <p class="section-description">
+                        Disfruta de bebidas de especialidad, postres artesanales y un ambiente pensado para estudiar, trabajar o simplemente descansar.
+                    </p>
+                    <a href="#menu" class="btn btn-primary">
+                        Conoce más
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7"/>
+                        </svg>
+                    </a>
+                </div>
+                
+                <div class="services-cards">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M17 8h1a4 4 0 110 8h-1M3 8h14v9a4 4 0 01-4 4H7a4 4 0 01-4-4V8zM6 2v2M10 2v2M14 2v2"/>
+                            </svg>
+                        </div>
+                        <div class="service-info">
+                            <h3>Cafés de origen</h3>
+                            <p>Selección de granos especiales.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M3 9l1-1h16l1 1v10a2 2 0 01-2 2H5a2 2 0 01-2-2V9zM12 5v4M9 3h6"/>
+                            </svg>
+                        </div>
+                        <div class="service-info">
+                            <h3>Postres artesanales</h3>
+                            <p>El complemento perfecto.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="3" width="20" height="14" rx="2"/>
+                                <path d="M8 21h8M12 17v4"/>
+                            </svg>
+                        </div>
+                        <div class="service-info">
+                            <h3>Espacio de trabajo</h3>
+                            <p>Ideal para estudiar o crear.</p>
+                        </div>
+                    </div>
+                    
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M17 20h5v-2a3 3 0 00-5.356-1.857M17 20H7m10 0v-2c0-.656-.126-1.283-.356-1.857M7 20H2v-2a3 3 0 015.356-1.857M7 20v-2c0-.656.126-1.283.356-1.857m0 0a5.002 5.002 0 019.288 0M15 7a3 3 0 11-6 0 3 3 0 016 0zm6 3a2 2 0 11-4 0 2 2 0 014 0zM7 10a2 2 0 11-4 0 2 2 0 014 0z"/>
+                            </svg>
+                        </div>
+                        <div class="service-info">
+                            <h3>Encuentros y eventos</h3>
+                            <p>Un lugar para compartir.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="gallery" id="galeria">
+        <div class="container">
+            <div class="gallery-header">
+                <h2 class="gallery-title">Galería</h2>
+                <a href="#" class="gallery-link">Ver más</a>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/gallery-latte.png" alt="Latte art">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery-dessert.png" alt="Postre artesanal">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery-interior.png" alt="Interior del café">
+                </div>
+                <div class="gallery-item">
+                    <img src="images/gallery-atmosphere.png" alt="Ambiente del café">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about" id="nosotros">
+        <div class="container">
+            <div class="about-layout">
+                <div class="about-content">
+                    <span class="section-subtitle">NUESTRA HISTORIA</span>
+                    <h2 class="section-title">Más que una cafetería,<br><span class="highlight">un refugio.</span></h2>
+                    <p class="section-description">
+                        Nacimos de la pasión por el café bien hecho y los espacios que inspiran. Cada taza es una experiencia cuidadosamente preparada, cada rincón está diseñado para que te sientas en casa.
+                    </p>
+                    <p class="section-description">
+                        En Café Nōva creemos en los detalles, en la calidad sobre la cantidad y en crear momentos que valgan la pena.
+                    </p>
+                    
+                    <div class="about-stats">
+                        <div class="stat-item">
+                            <span class="stat-number">5+</span>
+                            <span class="stat-label">Años de experiencia</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">15+</span>
+                            <span class="stat-label">Variedades de café</span>
+                        </div>
+                        <div class="stat-item">
+                            <span class="stat-number">1000+</span>
+                            <span class="stat-label">Clientes felices</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="about-image">
+                    <img src="images/about-barista.png" alt="Barista preparando café">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contacto">
+        <div class="container">
+            <div class="contact-layout">
+                <div class="contact-info">
+                    <span class="section-subtitle">CONTACTO</span>
+                    <h2 class="section-title">Visítanos<br><span class="highlight">o escríbenos.</span></h2>
+                    
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z"/>
+                                    <path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Dirección</h4>
+                                <p>Calle Principal 123, Centro Histórico</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Horario</h4>
+                                <p>Lun - Vie: 7:00 - 21:00<br>Sáb - Dom: 8:00 - 22:00</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Teléfono</h4>
+                                <p>+34 123 456 789</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-item">
+                            <div class="contact-icon">
+                                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                    <path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z"/>
+                                </svg>
+                            </div>
+                            <div class="contact-text">
+                                <h4>Email</h4>
+                                <p>hola@cafenova.com</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="social-links">
+                        <a href="#" class="social-link" aria-label="Instagram">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <rect x="2" y="2" width="20" height="20" rx="5"/>
+                                <path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37zM17.5 6.5h.01"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Facebook">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/>
+                            </svg>
+                        </a>
+                        <a href="#" class="social-link" aria-label="Twitter">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+                                <path d="M23 3a10.9 10.9 0 01-3.14 1.53 4.48 4.48 0 00-7.86 3v1A10.66 10.66 0 013 4s-4 9 5 13a11.64 11.64 0 01-7 2c9 5 20 0 20-11.5a4.5 4.5 0 00-.08-.83A7.72 7.72 0 0023 3z"/>
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="contact-form-container">
+                    <form class="contact-form">
+                        <div class="form-group">
+                            <label for="name">Nombre</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="subject">Asunto</label>
+                            <input type="text" id="subject" name="subject" required>
+                        </div>
+                        
+                        <div class="form-group">
+                            <label for="message">Mensaje</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn btn-primary btn-full">
+                            Enviar mensaje
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <a href="#" class="footer-logo">Café Nōva</a>
+                    <p class="footer-tagline">Café de especialidad, postres artesanales y un espacio para ti.</p>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Navegación</h4>
+                    <ul>
+                        <li><a href="#inicio">Inicio</a></li>
+                        <li><a href="#menu">Menú</a></li>
+                        <li><a href="#servicios">Servicios</a></li>
+                        <li><a href="#nosotros">Nosotros</a></li>
+                        <li><a href="#galeria">Galería</a></li>
+                        <li><a href="#contacto">Contacto</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-links">
+                    <h4>Servicios</h4>
+                    <ul>
+                        <li><a href="#">Cafés de origen</a></li>
+                        <li><a href="#">Postres artesanales</a></li>
+                        <li><a href="#">Espacio de trabajo</a></li>
+                        <li><a href="#">Eventos privados</a></li>
+                    </ul>
+                </div>
+                
+                <div class="footer-contact">
+                    <h4>Contacto</h4>
+                    <p>Calle Principal 123<br>Centro Histórico</p>
+                    <p>+34 123 456 789<br>hola@cafenova.com</p>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2026 Café Nōva. Todos los derechos reservados.</p>
+                <p class="footer-disclaimer">Este es un sitio de demostración. Café Nōva es un negocio ficticio.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
